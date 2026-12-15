@@ -1,0 +1,24 @@
+{
+  "name": "clickdealer-skills-test",
+  "version": "1.0.0",
+  "description": "- Hand-drawn wireframe: `Design/wireframe-sketch.png` - Mock-ups: `Design/mockup-desktop.png`, `Design/mockup-tablet.png`, `Design/mockup-mobile.png` - Figma source file: https://www.figma.com/design/jUdSRq2mSnE85A4ycsDWDM/Click-Motors-%E2%80%93-Homepage-Promotion-Mock-ups?node-id=0-1&t=upqRXSebTdA4vkFr-1",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "lessc less/main.less css/main.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AOYousufi/clickdealer-skills-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AOYousufi/clickdealer-skills-test/issues"
+  },
+  "homepage": "https://github.com/AOYousufi/clickdealer-skills-test#readme",
+  "devDependencies": {
+    "less": "^4.9.1"
+  }
+}
