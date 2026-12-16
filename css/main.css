@@ -98,3 +98,34 @@ body {
   outline: 3px solid #133e8c;
   outline-offset: 3px;
 }
+@media (min-width: 1024px) {
+  .promo {
+    padding: 104px 40px;
+  }
+  .promo__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 56px;
+  }
+  .promo__title {
+    max-width: 640px;
+    margin: 0;
+    font-size: 60px;
+  }
+  .promo__intro {
+    max-width: 420px;
+    font-size: 19px;
+  }
+  .promo__grid {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+  }
+  .promo__card {
+    flex: 1;
+  }
+  .promo__button {
+    align-self: flex-start;
+  }
+}
