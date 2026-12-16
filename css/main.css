@@ -98,6 +98,25 @@ body {
   outline: 3px solid #133e8c;
   outline-offset: 3px;
 }
+@media (min-width: 600px) and (max-width: 1023px) {
+  .promo {
+    padding: 64px 40px;
+  }
+  .promo__title {
+    font-size: 46px;
+  }
+  .promo__card {
+    flex-direction: row;
+  }
+  .promo__image {
+    width: 260px;
+    flex-shrink: 0;
+    object-fit: cover;
+  }
+  .promo__button {
+    align-self: flex-start;
+  }
+}
 @media (min-width: 1024px) {
   .promo {
     padding: 104px 40px;

@@ -118,6 +118,31 @@ body {
 }
 
 
+@media (min-width: @bp-tablet) and (max-width: (@bp-desktop - 1px)) {
+  .promo {
+    padding: 64px 40px;
+  }
+
+  .promo__title {
+    font-size: 46px;
+  }
+
+  .promo__card {
+    flex-direction: row;
+  }
+
+  .promo__image {
+    width: 260px;
+    flex-shrink: 0;
+    object-fit: cover;
+  }
+
+  .promo__button {
+    align-self: flex-start;
+  }
+}
+
+
 
 @media (min-width: @bp-desktop) {
   .promo {
