@@ -4,3 +4,97 @@ body {
   color: #23272d;
   font-family: "Barlow", sans-serif;
 }
+.promo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+.promo__header {
+  margin-bottom: 32px;
+}
+.promo__title {
+  margin: 0 0 16px;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 36px;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+.promo__intro {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #4b525a;
+}
+.promo__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.promo__card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #d4d7d0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.promo__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.promo__content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 16px;
+  padding: 24px;
+}
+.promo__plate {
+  display: flex;
+  align-self: flex-start;
+  margin: 0;
+  background-color: #f6c90e;
+  border: 2px solid #23272d;
+  border-radius: 5px;
+  overflow: hidden;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 26px;
+  line-height: 1.1;
+}
+.promo__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  background-color: #133e8c;
+  color: #ffffff;
+}
+.promo__heading {
+  padding: 9px 16px;
+}
+.promo__text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #4b525a;
+}
+.promo__button {
+  margin-top: auto;
+  padding: 14px 24px;
+  border-radius: 4px;
+  background-color: #23272d;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+.promo__button:hover {
+  background-color: #f6c90e;
+  color: #23272d;
+}
+.promo__button:focus-visible {
+  outline: 3px solid #133e8c;
+  outline-offset: 3px;
+}

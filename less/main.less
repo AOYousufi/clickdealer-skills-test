@@ -6,3 +6,112 @@ body {
   color: @tarmac;
   font-family: @font-body;
 }
+
+.promo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+
+  &__header {
+    margin-bottom: 32px;
+  }
+
+  &__title {
+    margin: 0 0 16px;
+    font-family: @font-heading;
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: -0.5px;
+  }
+
+  &__intro {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.55;
+    color: @text-muted;
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    background-color: @white;
+    border: 1px solid @border;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 16px;
+    padding: 24px;
+  }
+
+  &__plate {
+    display: flex;
+    align-self: flex-start;
+    margin: 0;
+    background-color: @plate-yellow;
+    border: 2px solid @tarmac;
+    border-radius: 5px;
+    overflow: hidden;
+    font-family: @font-heading;
+    font-size: 26px;
+    line-height: 1.1;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    background-color: @plate-blue;
+    color: @white;
+  }
+
+  &__heading {
+    padding: 9px 16px;
+  }
+
+  &__text {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.55;
+    color: @text-muted;
+  }
+
+  &__button {
+    margin-top: auto;
+    padding: 14px 24px;
+    border-radius: 4px;
+    background-color: @tarmac;
+    color: @white;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+    &:hover {
+      background-color: @plate-yellow;
+      color: @tarmac;
+    }
+
+    &:focus-visible {
+      outline: 3px solid @plate-blue;
+      outline-offset: 3px;
+    }
+  }
+}
