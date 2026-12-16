@@ -11,6 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Semi+Condensed:wght@700&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="./css/main.css" />
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -23,7 +24,9 @@
                     put your current car towards your next one.
                 </p>
             </div>
-
+<button class="promo__toggle" type="button" aria-expanded="true" aria-controls="finance-card">
+  Hide finance offer
+</button>
 
             <div class="promo__grid">
                 <article class="promo__card">
@@ -53,7 +56,7 @@
                     </div>
                 </article>
 
-                <article class="promo__card">
+                <article class="promo__card" id="finance-card">
                     <img src="images/finance.webp" width="800" height="533"
                         alt="A smiling couple going through a finance plan on a tablet at a desk in a car showroom"
                         class="promo__image" />
